@@ -1,0 +1,11 @@
+project: savantenvs/Pikafish
+target: nnue_file
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz/nnue_file
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nnue_file/testsuite

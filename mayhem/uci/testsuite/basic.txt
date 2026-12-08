@@ -1,0 +1,6 @@
+uci
+isready
+position startpos moves h2e2 h9g7
+go depth 3
+eval
+d

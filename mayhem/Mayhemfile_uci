@@ -1,0 +1,11 @@
+project: savantenvs/Pikafish
+target: uci
+
+cmds:
+  - cmd: /mayhem/mayhem/out/pikafish_uci @@
+    afl: true
+    timeout: 20
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uci/testsuite

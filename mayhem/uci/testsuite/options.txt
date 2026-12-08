@@ -1,0 +1,4 @@
+setoption name NumaPolicy value 0-1:2-3
+setoption name Move Overhead value 100
+position fen 3k5/9/9/9/9/9/9/9/4R4/5K3 w - - 0 1
+go mate 2 searchmoves e1e8 e1d1

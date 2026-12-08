@@ -1,0 +1,7 @@
+setoption name MultiPV value 3
+setoption name UCI_ShowWDL value true
+position startpos
+go wtime 1000 btime 1000 winc 10 binc 10 movestogo 20
+ucinewgame
+position startpos moves h2e2
+go movetime 50
